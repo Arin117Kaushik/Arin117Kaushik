@@ -1,6 +1,6 @@
 ![banner](./assets/banner.png)
 
-## arin kaushik
+## Arin Kaushik
 
 building things that (usually) work. obsessing over AI, games, and whatever just dropped.
 
