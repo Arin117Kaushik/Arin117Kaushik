@@ -8,7 +8,7 @@ building things that (usually) work. obsessing over AI, games, and whatever just
 > location   : India
 > day job    : creative ops @ Bread Collective
 > obsessions : AI agents · video games · nerd culture
-> current    : just wrapped RDR2 // back in the Halo rabbit hole
+> current    : just wrapped Cyberpunk // back in the Halo rabbit hole
 ```
 
 ---
